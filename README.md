@@ -70,3 +70,12 @@ See [docs/TECHNICAL.md](docs/TECHNICAL.md).
 `tools/prebuilt/*.json`, which is all the patcher needs. `tools/check.py` runs without
 game files; `RAT_DOLS=<dir> python3 tools/verify.py` checks against retail DOLs.
 `tools/lab/` holds the Dolphin test harness.
+
+Copyright (c) 2026 quatric
+
+
+---
+
+## Contact
+
+- Discord: https://discord.gg/GDsUqK498S
