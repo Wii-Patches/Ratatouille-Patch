@@ -71,7 +71,7 @@ See [docs/TECHNICAL.md](docs/TECHNICAL.md).
 game files; `RAT_DOLS=<dir> python3 tools/verify.py` checks against retail DOLs.
 `tools/lab/` holds the Dolphin test harness.
 
-Copyright (c) 2026 quatric
+Copyright (c) 2026-2027 quatric
 
 
 ---
